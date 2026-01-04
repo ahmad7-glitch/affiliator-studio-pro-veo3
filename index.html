@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Affiliate Studio Pro - Verde Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=typography,forms"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #010a05; /* Deepest Forest */
+            color: #ecfdf5; /* Mint White */
+        }
+        
+        /* Luxury Green Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #02120b; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #064e3b;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981; /* Emerald */
+        }
+
+        /* Emerald Gradient Text */
+        .text-emerald-gradient {
+            background: linear-gradient(135deg, #6ee7b7 0%, #10b981 50%, #047857 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Standardized Input Glass Effect */
+        .atelier-input {
+            background-color: #062c21 !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            color: #ffffff !important;
+            border-radius: 0.75rem;
+            font-size: 0.75rem;
+            padding: 0.875rem 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .atelier-input:focus {
+            border-color: rgba(16, 185, 129, 0.5) !important;
+            box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.2);
+        }
+        .atelier-input::placeholder {
+            color: #4b5563;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        verde: {
+                            950: '#010a05', // Deepest Background
+                            900: '#02120b', // Sidebar/Panels
+                            850: '#031c13', // Sub-panels
+                            800: '#062c21', // Cards/Inputs
+                            700: '#093d30', // Hover
+                            600: '#059669', // Muted Active
+                            500: '#10b981', // Primary Emerald
+                            400: '#34d399', // Bright Accent
+                            300: '#6ee7b7', // Soft Accent
+                        },
+                        platinum: {
+                            500: '#94a3b8', // Silver Text
+                            400: '#cbd5e1', // Light Silver
+                        },
+                        atelier: {
+                            border: 'rgba(255, 255, 255, 0.08)',
+                            glass: 'rgba(2, 18, 11, 0.7)',
+                        }
+                    },
+                    backgroundImage: {
+                        'luxury-gradient': 'linear-gradient(to bottom right, #02120b, #010a05)',
+                        'emerald-shine': 'linear-gradient(45deg, rgba(16, 185, 129, 0) 40%, rgba(16, 185, 129, 0.1) 50%, rgba(16, 185, 129, 0) 60%)',
+                    }
+                }
+            }
+        }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-verde-950 text-gray-100 antialiased selection:bg-verde-500/30 selection:text-white overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
